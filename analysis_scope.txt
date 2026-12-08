@@ -1,0 +1,10 @@
+ANALYSIS SCOPE
+
+1. Analyze yearly crop production trends.
+2. Identify top-producing crops.
+3. Compare agricultural production across states.
+4. Analyze season-wise crop production.
+5. Identify top-producing districts.
+6. Compare crop cultivated area.
+7. Study relationships between area and production.
+8. Identify important agricultural patterns.
