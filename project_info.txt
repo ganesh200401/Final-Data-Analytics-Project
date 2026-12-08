@@ -1,0 +1,13 @@
+Project Title: Indian Agriculture Crop Production Analysis
+
+Project Domain: Agriculture
+
+Project Objective:
+To analyze Indian agricultural crop production data
+and identify useful patterns, trends and insights.
+
+Tools Used:
+Python, SQL, Excel, Power BI, Git and GitHub.
+
+Dataset:
+Indian Agriculture Crop Production Dataset.
