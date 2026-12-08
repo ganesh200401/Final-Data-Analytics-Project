@@ -11,3 +11,17 @@ Python, SQL, Excel, Power BI, Git and GitHub.
 
 Dataset:
 Indian Agriculture Crop Production Dataset.
+
+
+Dataset Details:
+Domain: Indian Agriculture
+Records: 246091
+Columns: 7
+Year Range: 1997 to 2015
+
+Main Analysis Areas:
+Crop Production
+Cultivated Area
+Agricultural Seasons
+State-wise Production
+District-wise Production
