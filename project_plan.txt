@@ -1,0 +1,12 @@
+INDIAN AGRICULTURE CROP PRODUCTION ANALYSIS
+
+Project Plan:
+
+1. Select Indian agriculture dataset.
+2. Inspect and clean the dataset.
+3. Perform exploratory data analysis.
+4. Create meaningful visualizations.
+5. Develop an interactive Power BI dashboard.
+6. Identify business insights.
+7. Prepare project documentation.
+8. Publish the project on GitHub.
